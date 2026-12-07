@@ -23,3 +23,6 @@ MemoryCaptures/
 
 # Crash reports
 *.stacktrace
+
+/exe/
+/exe.zip
