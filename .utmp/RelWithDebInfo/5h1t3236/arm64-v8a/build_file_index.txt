@@ -1,2 +1,0 @@
-E:\GameMaking\Prog\Unity\IMDM101 Project Ver 1\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
-E:\GameMaking\Prog\Unity\IMDM101 Project Ver 1\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
