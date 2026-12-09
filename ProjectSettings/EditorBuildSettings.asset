@@ -11,4 +11,5 @@ EditorBuildSettings:
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 74da74b09165d1640adea5a9f1444fb8, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 7916ea380d3ff1e4fb53cd26a0c4840b, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 0a05c650f3281974bbc6e38359382b6b, type: 2}
