@@ -5,3 +5,8 @@ Assets/GeniusCrate_Games/Bedroom_Set/Model/Bedroom_Set/Bed-03.fbx filter=lfs dif
 *.mp3 filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
+Assets/Bricks[[:space:]]Decals/Textures/Floor[[:space:]]texture/asphalt_2_normal.png filter=lfs diff=lfs merge=lfs -text
+Assets/Bricks[[:space:]]Decals/Textures/Floor[[:space:]]texture/asphalt_2_diffuse.png filter=lfs diff=lfs merge=lfs -text
+Assets/Bricks[[:space:]]Decals/Textures/Wall[[:space:]]texture/Wall_Var_2_diffuse.png filter=lfs diff=lfs merge=lfs -text
+Assets/Bricks[[:space:]]Decals/Textures/Wall[[:space:]]texture/Wall_Var_2_normal.png filter=lfs diff=lfs merge=lfs -text
+exe/group[[:space:]]project_Data/sharedassets0.assets.resS filter=lfs diff=lfs merge=lfs -text
