@@ -8,14 +8,13 @@ public class rightCon : MonoBehaviour
     {
         if (UI.isPC)
         {
-            Ray ray = pcCamera.ScreenPointToRay(new Vector3(Screen.width / 2, Screen.height / 2, 0)); // get the position to the mid of screen
+            Ray ray = pcCamera.ScreenPointToRay(new Vector3(Screen.width / 2, Screen.height / 2, 0)); 
             
             Vector3 targetPos = ray.GetPoint(0.2f);
             targetPos += pcCamera.transform.right * 0.26f; 
-            targetPos -= pcCamera.transform.up * 0.15f; // then move it relative to camera
+            targetPos -= pcCamera.transform.up * 0.15f; 
             
             transform.position = targetPos;
-            //transform.LocalRotation = pcCamera.rotation.LocalRotation;
         }
     }
 }
