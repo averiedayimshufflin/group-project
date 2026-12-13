@@ -14,8 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.InteractionLayerSettings
   m_LayerNames:
   - Default
+<<<<<<< HEAD
   - key
   - candle
+=======
+  - 
+  - 
+>>>>>>> 34c85392249bed1ec81dbcf8e2d223ff1c67b28a
   - 
   - 
   - 
