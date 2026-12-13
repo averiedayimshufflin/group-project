@@ -7,16 +7,6 @@
             "id": "97f112ab-38ce-49da-b106-4c5cc1b31f6f",
             "actions": [
                 {
-                    "name": "New action",
-                    "type": "Button",
-                    "id": "e83cc2c7-a606-4942-9bf9-eacac2ad6a02",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
                     "name": "Select",
                     "type": "Button",
                     "id": "e449abd1-5c66-4f1e-9e5b-17f401913dfe",
@@ -28,17 +18,6 @@
                 }
             ],
             "bindings": [
-                {
-                    "name": "",
-                    "id": "8aab7f0c-f7d1-4518-97b0-65a33e96d8e6",
-                    "path": "",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "New action",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
                 {
                     "name": "",
                     "id": "5829e885-56c8-44cb-9621-027aac7d1a9f",
@@ -54,6 +33,17 @@
                     "name": "",
                     "id": "cb2827fb-cda4-48b9-b2ce-d1c7b04b629f",
                     "path": "<Keyboard>/c",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Select",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "54f8b18f-7089-45a1-b6b2-da0ac8d4ef92",
+                    "path": "",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

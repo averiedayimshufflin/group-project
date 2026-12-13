@@ -1,80 +1,73 @@
 using UnityEngine;
 using Unity.XR.CoreUtils;
+using UnityEngine.XR.Interaction.Toolkit;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class TimeTravel : MonoBehaviour
 {
     [SerializeField] private XROrigin xrOrigin;
-    [SerializeField] private Transform pastTarget;
-    [SerializeField] private Transform futureTarget;
-    [SerializeField] private bool preserveRoomOffset;
+    [SerializeField] private Transform teleportTarget;
 
     [SerializeField] private AudioSource audioSource;
+
     [SerializeField] private AudioSource BGMusic;
     public CharacterController PCPlayer;
     public Rigidbody key;
-
-    private bool keyTeleport;
-
-    public bool IsInFuture { get; private set; }
-
-    public void TravelToPast()
+    private bool keyTeleport = false;
+    private Vector3 targetPos;
+    public GameObject pastTM;
+    public GameObject futureTM;
+    private XRSimpleInteractable pastInteractable;
+    private XRSimpleInteractable futureInteractable;
+    public void Awake()
     {
-        Travel(pastTarget, false);
+        pastInteractable = pastTM.GetComponent<XRSimpleInteractable>();
+        futureInteractable = futureTM.GetComponent<XRSimpleInteractable>();
+        pastInteractable.selectEntered.AddListener(TravelToFuture);
+        futureInteractable.selectEntered.AddListener(TravelToPast);
+    }
+    private void TravelToPast(SelectEnterEventArgs args)
+    {
+        targetPos = PCPlayer.transform.position;
+        targetPos.x = targetPos.x - 28.71f;
+        teleportTarget.position = targetPos;
+        xrOrigin.MoveCameraToWorldLocation(teleportTarget.position); 
+        PCPlayer.enabled = false;
+        PCPlayer.transform.position = teleportTarget.position;
+        PCPlayer.enabled = true;
+        audioSource.Play();
+        BGMusic.volume = 0.34f;
     }
 
-    public void TravelToFuture()
+    private void TravelToFuture(SelectEnterEventArgs args)
     {
-        Travel(futureTarget, true);
+        targetPos = PCPlayer.transform.position;
+        targetPos.x = targetPos.x + 28.71f;
+        teleportTarget.position = targetPos;
+        xrOrigin.MoveCameraToWorldLocation(teleportTarget.position);
+        PCPlayer.enabled = false;
+        PCPlayer.transform.position = teleportTarget.position;
+        PCPlayer.enabled = true;
+        audioSource.Play();
+        BGMusic.volume = 0.2f;
+
+        keyTeleport = true;
     }
 
-    private void Travel(Transform destination, bool future)
+    void FixedUpdate()
     {
-        if (destination == null || (preserveRoomOffset && future == IsInFuture))
-            return;
+        key.isKinematic = !(CandleLit.isLit);
 
-        var departure = IsInFuture ? futureTarget : pastTarget;
-        bool useOffset = preserveRoomOffset && departure != null;
-        var offset = useOffset ? destination.position - departure.position : Vector3.zero;
-
-        if (xrOrigin != null && xrOrigin.isActiveAndEnabled && xrOrigin.Camera != null)
+        if (keyTeleport)
         {
-            if (useOffset)
-                xrOrigin.Origin.transform.position += offset;
-            else
-                xrOrigin.MoveCameraToWorldLocation(destination.position);
-        }
-
-        if (PCPlayer != null)
-        {
-            bool wasEnabled = PCPlayer.enabled;
-            PCPlayer.enabled = false;
-            PCPlayer.transform.position = useOffset ? PCPlayer.transform.position + offset : destination.position;
-            PCPlayer.enabled = wasEnabled;
-        }
-
-        IsInFuture = future;
-        if (audioSource != null)
-            audioSource.Play();
-        if (BGMusic != null)
-            BGMusic.volume = future ? 0.1f : 0.4f;
-        if (future && key != null)
-            keyTeleport = true;
-    }
-
-    private void FixedUpdate()
-    {
-        if (key == null)
-            return;
-
-        key.isKinematic = !CandleLit.isLit;
-
-        if (!keyTeleport)
-            return;
-
-        key.isKinematic = true;
-        if (key.TryGetComponent<Collider>(out var keyCollider))
+            key.isKinematic = true;
+            var keyCollider = key.GetComponent<Collider>();
             keyCollider.enabled = false;
-        key.transform.SetPositionAndRotation(new Vector3(39.9f, 3.6f, 1.235f), Quaternion.Euler(-90f, 0f, 0f));
-        keyTeleport = false;
+            key.transform.position = new Vector3(23f, 3.6f, 1.235f);
+            key.transform.rotation = Quaternion.Euler(-90f, 0f, 0f);
+            keyCollider.enabled = true;
+            keyTeleport = false;
+        }
+
     }
 }

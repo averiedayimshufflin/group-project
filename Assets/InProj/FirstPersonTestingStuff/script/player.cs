@@ -4,7 +4,7 @@ using Unity.XR.CoreUtils;
 
 public class player : MonoBehaviour
 {
-    public float speed = 4f; //moving speed
+    public float speed = 6f; //moving speed
     public float grav = -9.81f; //gravity
     public static float sensitivity = 6.7f;
     public static float sensiAfterTrans = 6.7f / 17f; //real sensitivity after divided by 17 

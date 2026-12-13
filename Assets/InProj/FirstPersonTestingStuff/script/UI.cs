@@ -14,9 +14,9 @@ public class UI : MonoBehaviour // press esc to open menu
     public XROrigin xrOri;
     public Camera pcCamera;
     public Camera vrCamera;
-    public GameObject camOffset;
     public GameObject leftCon;
     public GameObject rightCon;
+    public GameObject PCCon;
     public static bool isPC;
 
     private bool isMenuOpen = false;
@@ -65,15 +65,16 @@ public class UI : MonoBehaviour // press esc to open menu
         }
     }
 
-    void DeviceChanged(bool isOn) // IsOn is true when in PC Status | when toggle changed
+    void DeviceChanged(bool isOn)
     {
         isPC = isOn;
-        vrCamera.gameObject.SetActive(!isOn); //ban VR becuase it limit change transform directly
         pcCamera.GetComponent<AudioListener>().enabled = isOn;
         vrCamera.GetComponent<AudioListener>().enabled = !isOn;
 
-        leftCon.SetActive(!isOn);
-        rightCon.SetActive(!isOn);
+        xrOri.gameObject.SetActive(!isOn);
+        vrCamera.enabled = !isOn;
+        pcCamera.enabled = isOn;
+        PCCon.SetActive(isOn);
         if (isOn)
         {
             vrCamera.transform.localRotation = Quaternion.identity;
