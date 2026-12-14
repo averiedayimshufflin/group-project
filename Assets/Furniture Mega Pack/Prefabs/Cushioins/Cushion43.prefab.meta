@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 7f2c238736980464181dbd6106cc5350
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 330002
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/Furniture Mega Pack/Prefabs/Cushioins/Cushion43.prefab
   uploadId: 785398
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

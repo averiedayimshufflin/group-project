@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: 7288659aa66466340ad25847f54eb864
-timeCreated: 1456755102
-licenseType: Store
-DefaultImporter:
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 320977
@@ -13,3 +7,8 @@ AssetOrigin:
   packageVersion: 0.0.1
   assetPath: Assets/PolyOne/Cobwebs Pack/Scene/Demo_Cobwebs.unity
   uploadId: 758465
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

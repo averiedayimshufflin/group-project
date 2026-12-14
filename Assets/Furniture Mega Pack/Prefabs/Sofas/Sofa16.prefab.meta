@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: ff0371b9df635b744b26c9db3afe0b0e
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 330002
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/Furniture Mega Pack/Prefabs/Sofas/Sofa16.prefab
   uploadId: 785398
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

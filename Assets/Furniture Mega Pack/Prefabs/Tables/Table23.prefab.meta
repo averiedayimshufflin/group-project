@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 4818af0477ba94a49acd48e7aeded4b9
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 330002
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/Furniture Mega Pack/Prefabs/Tables/Table23.prefab
   uploadId: 785398
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -101,6 +101,10 @@ Preset:
     value: 0
     objectReference: {fileID: 0}
   - target: {fileID: 0}
+    propertyPath: m_GrabMoveInput.m_InputActionPerformed.m_Priority
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
     propertyPath: m_GrabMoveInput.m_InputActionValue.m_Name
     value: Grab Move Value
     objectReference: {fileID: 0}
@@ -130,6 +134,10 @@ Preset:
     objectReference: {fileID: 0}
   - target: {fileID: 0}
     propertyPath: m_GrabMoveInput.m_InputActionValue.m_Flags
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_GrabMoveInput.m_InputActionValue.m_Priority
     value: 0
     objectReference: {fileID: 0}
   - target: {fileID: 0}
@@ -209,7 +217,16 @@ Preset:
     value: 0
     objectReference: {fileID: 0}
   - target: {fileID: 0}
+    propertyPath: m_GrabMoveAction.m_Action.m_Priority
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
     propertyPath: m_GrabMoveAction.m_Reference
     value: 
     objectReference: {fileID: 0}
   m_ExcludedProperties: []
+  m_CoupledType:
+    m_NativeTypeID: 0
+    m_ManagedTypePPtr: {fileID: 0}
+    m_ManagedTypeFallback: 
+  m_CoupledProperties: []

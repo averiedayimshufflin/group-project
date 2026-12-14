@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: a3ad0658c6cd02a4094db57748e84db4
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 330002
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/KitchenOven04.prefab
   uploadId: 785398
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

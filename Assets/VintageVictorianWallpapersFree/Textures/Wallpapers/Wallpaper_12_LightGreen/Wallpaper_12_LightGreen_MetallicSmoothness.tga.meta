@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: a5375c4cf18103c4b927e0f5549b32fb
+AssetOrigin:
+  serializedVersion: 1
+  productId: 401812
+  packageName: Free Vintage Victorian Wallpaper Pack
+  packageVersion: 1.0.1
+  assetPath: Assets/VintageVictorianWallpapersFree/Textures/Wallpapers/Wallpaper_12_LightGreen/Wallpaper_12_LightGreen_MetallicSmoothness.tga
+  uploadId: 983964
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -53,7 +60,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 0
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 0
   textureShape: 1
   singleChannelComponent: 0
@@ -128,10 +137,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 401812
-  packageName: Free Vintage Victorian Wallpaper Pack
-  packageVersion: 1.0.1
-  assetPath: Assets/VintageVictorianWallpapersFree/Textures/Wallpapers/Wallpaper_12_LightGreen/Wallpaper_12_LightGreen_MetallicSmoothness.tga
-  uploadId: 983964

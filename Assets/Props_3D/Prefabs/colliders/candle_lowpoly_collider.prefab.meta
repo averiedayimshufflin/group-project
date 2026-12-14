@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 45e60e31b90044362b56f78ca8f79778
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 221035
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.02
   assetPath: Assets/Props_3D/Prefabs/colliders/candle_lowpoly_collider.prefab
   uploadId: 586663
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

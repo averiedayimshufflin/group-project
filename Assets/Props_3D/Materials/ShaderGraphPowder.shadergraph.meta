@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: cbc0168aad6f44330906c3e778d4c2b8
+AssetOrigin:
+  serializedVersion: 1
+  productId: 221035
+  packageName: Props 3D
+  packageVersion: 1.02
+  assetPath: Assets/Props_3D/Materials/ShaderGraphPowder.shadergraph
+  uploadId: 586663
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -8,10 +15,13 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
-AssetOrigin:
-  serializedVersion: 1
-  productId: 221035
-  packageName: Props 3D
-  packageVersion: 1.02
-  assetPath: Assets/Props_3D/Materials/ShaderGraphPowder.shadergraph
-  uploadId: 586663
+  useAsTemplate: 0
+  exposeTemplateAsShader: 0
+  indexedData: {fileID: -3424247175808206760, guid: cbc0168aad6f44330906c3e778d4c2b8, type: 3}
+  template:
+    name: 
+    category: 
+    description: 
+    icon: {instanceID: 0}
+    thumbnail: {instanceID: 0}
+    order: 0

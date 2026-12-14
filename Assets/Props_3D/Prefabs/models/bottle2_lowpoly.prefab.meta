@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: f7e4f3016a12a436e9cdd94a0a1c8866
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 221035
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.02
   assetPath: Assets/Props_3D/Prefabs/models/bottle2_lowpoly.prefab
   uploadId: 586663
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

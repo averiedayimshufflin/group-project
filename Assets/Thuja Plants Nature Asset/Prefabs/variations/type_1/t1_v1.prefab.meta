@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: fd1be073e4893934fb4be121268f4688
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 241909
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/Thuja Plants Nature Asset/Prefabs/variations/type_1/t1_v1.prefab
   uploadId: 549998
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,15 +1,5 @@
 fileFormatVersion: 2
 guid: 9ce1a9e4a08100f4680ff744a2d36994
-timeCreated: 1499181756
-licenseType: Store
-MonoImporter:
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 280509
@@ -17,3 +7,12 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/Free Wood Door Pack/Script/CameraOpenDoor.cs
   uploadId: 658197
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

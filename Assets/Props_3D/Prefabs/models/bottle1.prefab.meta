@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 53d51af35c8234189b1340887ac652c2
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 221035
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.02
   assetPath: Assets/Props_3D/Prefabs/models/bottle1.prefab
   uploadId: 586663
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

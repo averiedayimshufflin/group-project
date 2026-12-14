@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: f2f4e1c859c3607409c8f64608a9367b
-DefaultImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 316978
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/ZNS3D/Mix_Furniture_Pack/Demo/Demo_Scene.unity
   uploadId: 748272
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: ba577e1642715534585fb21ba6d0529a
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 100100000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 118178
@@ -13,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/Azerilo/Free Rug Pack/Prefab/Rug1.prefab
   uploadId: 244222
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 7323a68bf4c955d4b830306b1f6f5388
-DefaultImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 401812
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0.1
   assetPath: Assets/Scenes/Demo_WallpaperGallery.unity
   uploadId: 983964
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

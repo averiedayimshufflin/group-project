@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 731917776111cfd4e8e238be7a676f44
+AssetOrigin:
+  serializedVersion: 1
+  productId: 280509
+  packageName: Free Wood Door Pack
+  packageVersion: 1.0
+  assetPath: Assets/Free Wood Door Pack/Script/Door.cs
+  uploadId: 658197
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -9,10 +16,3 @@ MonoImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 280509
-  packageName: Free Wood Door Pack
-  packageVersion: 1.0
-  assetPath: Assets/Free Wood Door Pack/Script/Door.cs
-  uploadId: 658197

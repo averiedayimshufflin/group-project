@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 00610deb61efbe84e8b982227e4b1529
+AssetOrigin:
+  serializedVersion: 1
+  productId: 401812
+  packageName: Free Vintage Victorian Wallpaper Pack
+  packageVersion: 1.0.1
+  assetPath: Assets/VintageVictorianWallpapersFree/Textures/Bonus/DarkBaseboard/Dark_Baseboard_Height.png
+  uploadId: 983964
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -53,7 +60,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 0
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 0
   textureShape: 1
   singleChannelComponent: 0
@@ -128,10 +137,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 401812
-  packageName: Free Vintage Victorian Wallpaper Pack
-  packageVersion: 1.0.1
-  assetPath: Assets/VintageVictorianWallpapersFree/Textures/Bonus/DarkBaseboard/Dark_Baseboard_Height.png
-  uploadId: 983964

@@ -23,6 +23,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8001305073861953593}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -30,14 +31,13 @@ Transform:
   m_Children:
   - {fileID: 6179166974595529358}
   m_Father: {fileID: 0}
-  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &7466037715274249805
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
-    serializedVersion: 2
+    serializedVersion: 3
     m_TransformParent: {fileID: 7602592548927288199}
     m_Modifications:
     - target: {fileID: 3628914080925895875, guid: 71be0beb65386304b80845d4236b26d7, type: 3}
@@ -89,7 +89,9 @@ PrefabInstance:
       value: thuja 13
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 71be0beb65386304b80845d4236b26d7, type: 3}
 --- !u!4 &6179166974595529358 stripped
 Transform:

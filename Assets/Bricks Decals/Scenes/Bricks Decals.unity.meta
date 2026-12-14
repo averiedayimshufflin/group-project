@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 39224f707ffbc8b40a6cdd71a19687ee
-DefaultImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 287766
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.1
   assetPath: Assets/Bricks Decals/Scenes/Bricks Decals.unity
   uploadId: 674229
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

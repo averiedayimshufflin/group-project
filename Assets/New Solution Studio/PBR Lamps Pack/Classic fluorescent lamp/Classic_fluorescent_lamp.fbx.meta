@@ -1,7 +1,14 @@
 fileFormatVersion: 2
 guid: 905ad21e346dbeb40ba8b17f8fad8179
+AssetOrigin:
+  serializedVersion: 1
+  productId: 70181
+  packageName: Free PBR Lamps
+  packageVersion: 2.2
+  assetPath: Assets/New Solution Studio/PBR Lamps Pack/Classic fluorescent lamp/Classic_fluorescent_lamp.fbx
+  uploadId: 663801
 ModelImporter:
-  serializedVersion: 21202
+  serializedVersion: 24600
   internalIDToNameTable:
   - first:
       1: 100000
@@ -71,6 +78,7 @@ ModelImporter:
     materialName: 2
     materialSearch: 1
     materialLocation: 1
+    searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
@@ -78,8 +86,6 @@ ModelImporter:
     optimizeGameObjects: 0
     removeConstantScaleCurves: 0
     motionNodeName: 
-    rigImportErrors: 
-    rigImportWarnings: 
     animationImportErrors: 
     animationImportWarnings: 
     animationRetargetingWarnings: 
@@ -102,6 +108,9 @@ ModelImporter:
     addColliders: 0
     useSRGBMaterialColor: 1
     sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
     importVisibility: 0
     importBlendShapes: 1
     importCameras: 0
@@ -119,6 +128,11 @@ ModelImporter:
     maxBonesPerVertex: 4
     minBoneWeight: 0.001
     optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
     meshOptimizationFlags: -1
     indexFormat: 1
     secondaryUVAngleDistortion: 8
@@ -129,6 +143,7 @@ ModelImporter:
     secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
     useFileScale: 1
+    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
     normalImportMode: 0
@@ -137,6 +152,7 @@ ModelImporter:
     legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
     blendShapeNormalImportMode: 1
     normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 1
   referencedClips: []
   importAnimation: 1
   humanDescription:
@@ -161,14 +177,9 @@ ModelImporter:
   humanoidOversampling: 1
   avatarSetup: 0
   addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 70181
-  packageName: Free PBR Lamps
-  packageVersion: 2.2
-  assetPath: Assets/New Solution Studio/PBR Lamps Pack/Classic fluorescent lamp/Classic_fluorescent_lamp.fbx
-  uploadId: 663801

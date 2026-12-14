@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: 4e14eac951f545644938183de43cf283
-timeCreated: 1472025902
-licenseType: Store
-NativeFormatImporter:
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 70181
@@ -13,3 +7,9 @@ AssetOrigin:
   packageVersion: 2.2
   assetPath: Assets/New Solution Studio/PBR Lamps Pack/Classic fluorescent lamp/Materials/Classic_fluorescent_lamp.mat
   uploadId: 663801
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -82,9 +82,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
   m_Name: PostProcess Profile
   m_EditorClassIdentifier: 
-  components:
-  - {fileID: 5008397845490688811}
-  - {fileID: -3711944542256628736}
+  components: []
 --- !u!114 &5008397845490688811
 MonoBehaviour:
   m_ObjectHideFlags: 3

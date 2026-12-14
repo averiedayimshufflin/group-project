@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: d637c27c09649ce46bf4054aad07904c
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 100100000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 133820
@@ -13,3 +7,8 @@ AssetOrigin:
   packageVersion: 2.0
   assetPath: Assets/WindowAndDoorsPack01/Mesh/Prefabs/6PanelDoor03.prefab
   uploadId: 715535
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

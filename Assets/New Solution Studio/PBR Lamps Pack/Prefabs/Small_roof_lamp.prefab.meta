@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 1e2941f20c0bcc942be4b7b1f12cd6d4
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 70181
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 2.2
   assetPath: Assets/New Solution Studio/PBR Lamps Pack/Prefabs/Small_roof_lamp.prefab
   uploadId: 663801
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

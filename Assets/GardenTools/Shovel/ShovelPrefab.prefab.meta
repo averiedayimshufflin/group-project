@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: df49161344bb1984fa65e7ccd3a06653
-timeCreated: 1470513009
-licenseType: Store
-NativeFormatImporter:
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 68960
@@ -13,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0
   assetPath: Assets/GardenTools/Shovel/ShovelPrefab.prefab
   uploadId: 131125
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

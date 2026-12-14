@@ -146,10 +146,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
   m_Name: Sky and Fog Settings
   m_EditorClassIdentifier: 
-  components:
-  - {fileID: 5956500694022669688}
-  - {fileID: -1298627536359793398}
-  - {fileID: 1548790321264051710}
+  components: []
 --- !u!114 &1548790321264051710
 MonoBehaviour:
   m_ObjectHideFlags: 3

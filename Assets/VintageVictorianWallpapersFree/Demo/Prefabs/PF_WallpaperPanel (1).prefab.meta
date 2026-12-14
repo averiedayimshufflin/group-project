@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 3faffb0d850a29f4387eced3d284dfc5
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 401812
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.0.1
   assetPath: Assets/VintageVictorianWallpapersFree/Demo/Prefabs/PF_WallpaperPanel (1).prefab
   uploadId: 983964
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

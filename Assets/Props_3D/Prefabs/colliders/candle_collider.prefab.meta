@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 2fd4996336cb14ab583ca2576e349a74
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 221035
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 1.02
   assetPath: Assets/Props_3D/Prefabs/colliders/candle_collider.prefab
   uploadId: 586663
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

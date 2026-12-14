@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
 using Unity.XR.CoreUtils;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
@@ -7,13 +9,18 @@ public class TimeTravel : MonoBehaviour
 {
     [SerializeField] private XROrigin xrOrigin;
     [SerializeField] private Transform teleportTarget;
+    [SerializeField] private Volume futureVolume;
+    [SerializeField] private Volume pastVolume;
 
     [SerializeField] private AudioSource audioSource;
+
+    [SerializeField] private CameraWarp cameraWarp;
 
     [SerializeField] private AudioSource BGMusic;
     public CharacterController PCPlayer;
     public Rigidbody key;
     private bool keyTeleport = false;
+    public bool IsInFuture;
     private Vector3 targetPos;
     public GameObject pastTM;
     public GameObject futureTM;
@@ -23,10 +30,15 @@ public class TimeTravel : MonoBehaviour
     {
         pastInteractable = pastTM.GetComponent<XRSimpleInteractable>();
         futureInteractable = futureTM.GetComponent<XRSimpleInteractable>();
-        pastInteractable.selectEntered.AddListener(TravelToFuture);
-        futureInteractable.selectEntered.AddListener(TravelToPast);
+        pastInteractable.selectEntered.AddListener(OnTravelToFuture);
+        futureInteractable.selectEntered.AddListener(OnTravelToPast);
+        IsInFuture = false;
     }
-    private void TravelToPast(SelectEnterEventArgs args)
+
+    public void OnTravelToPast(SelectEnterEventArgs args) {
+        TravelToPast();
+    }
+    public void TravelToPast()
     {
         targetPos = PCPlayer.transform.position;
         targetPos.x = targetPos.x - 28.71f;
@@ -35,11 +47,18 @@ public class TimeTravel : MonoBehaviour
         PCPlayer.enabled = false;
         PCPlayer.transform.position = teleportTarget.position;
         PCPlayer.enabled = true;
-        audioSource.Play();
+        cameraWarp.TriggerWarp();
         BGMusic.volume = 0.34f;
+        BGMusic.pitch = 1f;
+        IsInFuture = false;
+        futureVolume.weight = 0f;
+        pastVolume.weight = 1f;
     }
 
-    private void TravelToFuture(SelectEnterEventArgs args)
+    public void OnTravelToFuture(SelectEnterEventArgs args) {
+        TravelToFuture();
+    }
+    public void TravelToFuture()
     {
         targetPos = PCPlayer.transform.position;
         targetPos.x = targetPos.x + 28.71f;
@@ -48,10 +67,14 @@ public class TimeTravel : MonoBehaviour
         PCPlayer.enabled = false;
         PCPlayer.transform.position = teleportTarget.position;
         PCPlayer.enabled = true;
-        audioSource.Play();
-        BGMusic.volume = 0.2f;
+        cameraWarp.TriggerWarp();
+        BGMusic.volume = 0.15f;
+        BGMusic.pitch = 0.9f;
+        futureVolume.weight = 1f;
+        pastVolume.weight = 0f;
 
         keyTeleport = true;
+        IsInFuture = true;
     }
 
     void FixedUpdate()

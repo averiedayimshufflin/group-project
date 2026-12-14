@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 63595670e1005b644a5d30b65484a33d
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 70181
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 2.2
   assetPath: Assets/New Solution Studio/PBR Lamps Pack/Prefabs/Large_round_lamp.prefab
   uploadId: 663801
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

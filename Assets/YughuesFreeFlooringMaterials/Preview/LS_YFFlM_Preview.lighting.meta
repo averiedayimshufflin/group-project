@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: d1dc106a62d0c2745bff04359b032631
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 4890085278179872738
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 13213
@@ -13,3 +7,9 @@ AssetOrigin:
   packageVersion: 1.1
   assetPath: Assets/YughuesFreeFlooringMaterials/Preview/LS_YFFlM_Preview.lighting
   uploadId: 743679
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
