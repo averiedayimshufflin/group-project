@@ -12,17 +12,30 @@ public class CandleLit : MonoBehaviour
     private XRSimpleInteractable simpleInteractable;
 
 
-    void Start()
+    private void Start()
     {
-        isLit = true;
-        simpleInteractable = GetComponent<UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable>();
+        if (!TryGetComponent(out simpleInteractable) ||
+            candleFuture == null || candleWaxFuture == null || fire == null)
+            return;
+
         simpleInteractable.activated.AddListener(OnGrab);
-        OnGrab(null);
+        SetLit(false);
+    }
+
+    private void OnDestroy()
+    {
+        if (simpleInteractable != null)
+            simpleInteractable.activated.RemoveListener(OnGrab);
     }
 
     private void OnGrab(ActivateEventArgs args)
     {
-        isLit = !isLit;
+        SetLit(!isLit);
+    }
+
+    private void SetLit(bool lit)
+    {
+        isLit = lit;
         candleFuture.SetActive(!isLit);
         candleWaxFuture.SetActive(isLit);
         fire.SetActive(isLit);
