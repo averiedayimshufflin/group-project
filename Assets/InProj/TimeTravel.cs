@@ -19,14 +19,21 @@ public class TimeTravel : MonoBehaviour
     public GameObject futureTM;
     private XRSimpleInteractable pastInteractable;
     private XRSimpleInteractable futureInteractable;
+
+    public bool IsInFuture { get; private set; }
+
     public void Awake()
     {
         pastInteractable = pastTM.GetComponent<XRSimpleInteractable>();
         futureInteractable = futureTM.GetComponent<XRSimpleInteractable>();
-        pastInteractable.selectEntered.AddListener(TravelToFuture);
-        futureInteractable.selectEntered.AddListener(TravelToPast);
+        pastInteractable.selectEntered.AddListener(OnPastMachineSelected);
+        futureInteractable.selectEntered.AddListener(OnFutureMachineSelected);
     }
-    private void TravelToPast(SelectEnterEventArgs args)
+
+    private void OnPastMachineSelected(SelectEnterEventArgs args) => TravelToFuture();
+    private void OnFutureMachineSelected(SelectEnterEventArgs args) => TravelToPast();
+
+    public void TravelToPast()
     {
         targetPos = PCPlayer.transform.position;
         targetPos.x = targetPos.x - 28.71f;
@@ -35,11 +42,12 @@ public class TimeTravel : MonoBehaviour
         PCPlayer.enabled = false;
         PCPlayer.transform.position = teleportTarget.position;
         PCPlayer.enabled = true;
+        IsInFuture = false;
         audioSource.Play();
         BGMusic.volume = 0.34f;
     }
 
-    private void TravelToFuture(SelectEnterEventArgs args)
+    public void TravelToFuture()
     {
         targetPos = PCPlayer.transform.position;
         targetPos.x = targetPos.x + 28.71f;
@@ -48,6 +56,7 @@ public class TimeTravel : MonoBehaviour
         PCPlayer.enabled = false;
         PCPlayer.transform.position = teleportTarget.position;
         PCPlayer.enabled = true;
+        IsInFuture = true;
         audioSource.Play();
         BGMusic.volume = 0.2f;
 
