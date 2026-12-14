@@ -7,6 +7,7 @@ public class CandleLit : MonoBehaviour
     public GameObject candleFuture;
     public GameObject candleWaxFuture;
     public GameObject fire;
+    [SerializeField]
     public static bool isLit = true;
     private XRSimpleInteractable simpleInteractable;
 
