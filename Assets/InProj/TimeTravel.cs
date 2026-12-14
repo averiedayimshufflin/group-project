@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 using Unity.XR.CoreUtils;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
@@ -7,6 +8,9 @@ public class TimeTravel : MonoBehaviour
 {
     [SerializeField] private XROrigin xrOrigin;
     [SerializeField] private Transform teleportTarget;
+    [SerializeField] private Volume pastVolume;
+    [SerializeField] private Volume futureVolume;
+    [SerializeField] private CameraWarp cameraWarp;
 
     [SerializeField] private AudioSource audioSource;
 
@@ -45,6 +49,7 @@ public class TimeTravel : MonoBehaviour
         IsInFuture = false;
         audioSource.Play();
         BGMusic.volume = 0.34f;
+        UpdateTravelEffects();
     }
 
     public void TravelToFuture()
@@ -61,6 +66,17 @@ public class TimeTravel : MonoBehaviour
         BGMusic.volume = 0.2f;
 
         keyTeleport = true;
+        UpdateTravelEffects();
+    }
+
+    private void UpdateTravelEffects()
+    {
+        if (pastVolume != null)
+            pastVolume.weight = IsInFuture ? 0f : 1f;
+        if (futureVolume != null)
+            futureVolume.weight = IsInFuture ? 1f : 0f;
+        if (cameraWarp != null)
+            cameraWarp.TriggerWarp();
     }
 
     void FixedUpdate()
