@@ -49,6 +49,7 @@ public class TimeTravel : MonoBehaviour
         IsInFuture = false;
         audioSource.Play();
         BGMusic.volume = 0.34f;
+        BGMusic.pitch = 1f;
         UpdateTravelEffects();
     }
 
@@ -63,7 +64,8 @@ public class TimeTravel : MonoBehaviour
         PCPlayer.enabled = true;
         IsInFuture = true;
         audioSource.Play();
-        BGMusic.volume = 0.2f;
+        BGMusic.volume = 0.15f;
+        BGMusic.pitch = 0.9f;
 
         keyTeleport = true;
         UpdateTravelEffects();
