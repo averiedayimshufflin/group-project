@@ -9,6 +9,12 @@ public class PlantWatering : MonoBehaviour
     [SerializeField] private AudioSource water;
 
     private bool hasBeenWatered = false;
+    
+    public void Start()
+    {
+        PlantReveal.SetActive(false);
+        PlantRemove.SetActive(true);
+    }
 
     private void OnTriggerStay(Collider other)
     {
