@@ -7,35 +7,26 @@ public class CandleLit : MonoBehaviour
     public GameObject candleFuture;
     public GameObject candleWaxFuture;
     public GameObject fire;
-    [SerializeField]
-    public static bool isLit = true;
+    public bool isLit = false;
     private XRSimpleInteractable simpleInteractable;
 
 
     private void Start()
     {
-        if (!TryGetComponent(out simpleInteractable) ||
-            candleFuture == null || candleWaxFuture == null || fire == null)
-            return;
-
-        simpleInteractable.activated.AddListener(OnGrab);
-        SetLit(false);
+        simpleInteractable = GetComponent<XRSimpleInteractable>();
+        simpleInteractable.selectEntered.AddListener(OnGrab);
+        candleFuture.SetActive(true);
+        candleWaxFuture.SetActive(false);
+        fire.SetActive(false);
+    }
+    private void OnGrab(SelectEnterEventArgs args)
+    {
+        SetLit();
     }
 
-    private void OnDestroy()
+    private void SetLit()
     {
-        if (simpleInteractable != null)
-            simpleInteractable.activated.RemoveListener(OnGrab);
-    }
-
-    private void OnGrab(ActivateEventArgs args)
-    {
-        SetLit(!isLit);
-    }
-
-    private void SetLit(bool lit)
-    {
-        isLit = lit;
+        isLit = !isLit;
         candleFuture.SetActive(!isLit);
         candleWaxFuture.SetActive(isLit);
         fire.SetActive(isLit);

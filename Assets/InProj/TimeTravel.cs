@@ -15,6 +15,7 @@ public class TimeTravel : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
 
     [SerializeField] private AudioSource BGMusic;
+    public CandleLit candle;
     public CharacterController PCPlayer;
     public Rigidbody key;
     private bool keyTeleport = false;
@@ -83,14 +84,15 @@ public class TimeTravel : MonoBehaviour
 
     void FixedUpdate()
     {
-        key.isKinematic = !(CandleLit.isLit);
+        key.isKinematic = !candle.isLit;
 
         if (keyTeleport)
         {
             key.isKinematic = true;
             var keyCollider = key.GetComponent<Collider>();
             keyCollider.enabled = false;
-            key.transform.position = new Vector3(23f, 3.6f, 1.235f);
+            if (candle.isLit) {key.transform.position = new Vector3(23.31f, 3.74f, 1.215f);}
+            else {key.transform.position = new Vector3(10f, 4f, -2.1f);}
             key.transform.rotation = Quaternion.Euler(-90f, 0f, 0f);
             keyCollider.enabled = true;
             keyTeleport = false;

@@ -152,6 +152,8 @@ PlayerSettings:
   bundleVersion: 0.1.0
   preloadedAssets:
   - {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - {fileID: 2680367588928284493, guid: 7916ea380d3ff1e4fb53cd26a0c4840b, type: 2}
+  - {fileID: -7611856758668612214, guid: 0a05c650f3281974bbc6e38359382b6b, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   xboxOneDisableKinectGpuReservation: 1
@@ -878,11 +880,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: b3dd3e61-bf38-4257-a408-13867206396e
+  cloudProjectId: fe08dd3e-87a8-45e0-afe7-f34e76e43d83
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: group project
-  organizationId: averieahn
+  organizationId: hlin0812
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

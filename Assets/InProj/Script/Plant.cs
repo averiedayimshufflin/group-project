@@ -11,16 +11,7 @@ public class Plant : MonoBehaviour
     void Awake()
     {
         interactable = GetComponent<XRSimpleInteractable>();
-    }
-
-    void OnEnable()
-    {
         interactable.selectEntered.AddListener(selectEnter);
-    }
-
-    void OnDisable()
-    {
-        interactable.selectEntered.RemoveListener(selectEnter);
     }
 
     private void selectEnter(SelectEnterEventArgs args) {

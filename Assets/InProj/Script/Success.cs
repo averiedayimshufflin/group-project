@@ -3,9 +3,6 @@ using UnityEngine.XR.Interaction.Toolkit;
 
 public class Success : MonoBehaviour
 {
-    private bool isCodeCorrect;
-    private bool isKeyInserted;
-
     public ButtonMaterial buttonTrueR1;
     public ButtonMaterial buttonFalseR11;
     public ButtonMaterial buttonFalseR12;
@@ -21,7 +18,10 @@ public class Success : MonoBehaviour
     public GameObject keyhole;
     private UnityEngine.XR.Interaction.Toolkit.Interactors.XRSocketInteractor socket;
     public GameObject success;
-    public bool isSuccess;
+    public bool isSuccess = false;
+    [SerializeField]private bool isCodeCorrect;
+    [SerializeField]private bool isKeyInserted;
+    public AudioSource successSound;
 
     void Start()
     {
@@ -40,6 +40,7 @@ public class Success : MonoBehaviour
         } else {isCodeCorrect = false;}
         if (isCodeCorrect && isKeyInserted)
         {
+            if (!isSuccess) {successSound.Play();}
             isSuccess = true;
             success.SetActive(true);
         }
